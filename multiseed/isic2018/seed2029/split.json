@@ -1,0 +1,11 @@
+{
+  "dataset": "isic2018",
+  "seed": 2029,
+  "pool": 2694,
+  "counts": {
+    "train": 1886,
+    "test": 808
+  },
+  "protocol": "default_rng(seed).permutation(N); train[0:1886]/test[1886:2694] (no validation split)",
+  "sort": "numeric ISIC id ascending"
+}

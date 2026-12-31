@@ -1,0 +1,12 @@
+{
+  "dataset": "isic2017",
+  "seed": 2028,
+  "pool": 2000,
+  "counts": {
+    "train": 1250,
+    "val": 150,
+    "test": 600
+  },
+  "protocol": "default_rng(seed).permutation(N); train[0:1250]/val[1250:1400]/test[1400:2000]",
+  "sort": "numeric ISIC id ascending"
+}
